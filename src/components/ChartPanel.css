@@ -1,0 +1,16 @@
+/* ChartPanel styles */
+.chart-panel {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 1.5rem;
+}
+
+.chart-wrapper {
+  position: relative;
+  max-height: 400px;
+}
+
+.chart-wrapper canvas {
+  width: 100% !important;
+}

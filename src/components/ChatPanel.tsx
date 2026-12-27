@@ -1,12 +1,11 @@
 // ChatPanel renders the AI chat inline in the page once a CSV has been uploaded.
 // It passes the MCP server URL and session id as headers so the model can call the data tools.
-// The visitor must have a CSV uploaded before the chat is active.
 
 import { AiChatInline } from '@tensorpass/aiconnect-react';
 import type { UploadResult } from './UploadZone.tsx';
 import './ChatPanel.css';
 
-const SYSTEM =
+export const SYSTEM =
   'You are an AI data analyst. The visitor has uploaded a CSV file. ' +
   'Use the available tools to answer their questions: ' +
   'get_columns to understand the data, ' +
@@ -25,7 +24,6 @@ interface Props {
 }
 
 export default function ChatPanel({ upload }: Props) {
-  // The MCP server needs the session id to find this visitor's uploaded CSV.
   const mcpHeaders = { 'X-Session-Id': upload.sessionId };
 
   return (
