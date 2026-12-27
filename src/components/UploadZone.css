@@ -1,0 +1,54 @@
+/* UploadZone styles */
+.upload-wrapper {
+  display: grid;
+  gap: 0.5rem;
+}
+
+.upload-zone {
+  border: 2px dashed var(--border);
+  border-radius: var(--radius);
+  padding: 2.5rem 1.5rem;
+  text-align: center;
+  cursor: pointer;
+  transition: border-color 0.15s, background 0.15s;
+  user-select: none;
+}
+
+.upload-zone:hover,
+.upload-zone--over {
+  border-color: var(--accent);
+  background: color-mix(in srgb, var(--accent) 6%, transparent);
+}
+
+.upload-zone--success {
+  border-color: #16a34a;
+  background: color-mix(in srgb, #16a34a 6%, transparent);
+  border-style: solid;
+}
+
+.upload-link {
+  color: var(--accent);
+  text-decoration: underline;
+}
+
+.upload-input {
+  display: none;
+}
+
+.upload-status {
+  margin: 0;
+  font-size: 0.875rem;
+}
+
+.upload-status--success {
+  color: #16a34a;
+}
+
+.upload-status--error {
+  color: #dc2626;
+}
+
+.upload-status--reading,
+.upload-status--uploading {
+  color: var(--text-muted);
+}
