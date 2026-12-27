@@ -1,4 +1,4 @@
-/* App layout */
+/* App layout and shared section styles */
 .app-layout {
   max-width: 52rem;
   margin: 0 auto;
@@ -32,5 +32,11 @@
   font-weight: 600;
   text-transform: uppercase;
   letter-spacing: 0.06em;
+  color: var(--text-muted);
+}
+
+.upload-info {
+  margin: 0.75rem 0 0;
+  font-size: 0.875rem;
   color: var(--text-muted);
 }
