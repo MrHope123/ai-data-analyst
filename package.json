@@ -17,6 +17,7 @@
   "dependencies": {
     "@tensorpass/aiconnect-react": "^0.1.27",
     "@tensorpass/aiconnect": "^0.1.27",
+    "chart.js": "^4.4.3",
     "react": "^19.1.0",
     "react-dom": "^19.1.0"
   },
