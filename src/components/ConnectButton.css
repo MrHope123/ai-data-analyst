@@ -1,0 +1,42 @@
+/* ConnectButton styles */
+.connect-status {
+  display: grid;
+  gap: 0.5rem;
+}
+
+.connect-status p {
+  margin: 0;
+  color: var(--text-muted);
+}
+
+.connect-status a {
+  color: var(--accent);
+}
+
+.connect-error {
+  color: #dc2626 !important;
+}
+
+.connect-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-top: 0.25rem;
+}
+
+.connect-status button {
+  padding: 0.4rem 0.9rem;
+  font: inherit;
+  font-size: 0.875rem;
+  border: 1px solid var(--border);
+  border-radius: 0.5rem;
+  background: var(--surface);
+  color: var(--text);
+  cursor: pointer;
+  transition: border-color 0.15s, background 0.15s;
+}
+
+.connect-status button:hover {
+  border-color: var(--accent);
+  background: color-mix(in srgb, var(--accent) 6%, transparent);
+}
