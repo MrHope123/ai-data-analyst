@@ -4,6 +4,7 @@ import { AiConnectProvider } from '@tensorpass/aiconnect-react';
 import { client } from './aiConnect.ts';
 import ConnectButton from './components/ConnectButton.tsx';
 import UploadZone from './components/UploadZone.tsx';
+import ChatPanel from './components/ChatPanel.tsx';
 import type { UploadResult } from './components/UploadZone.tsx';
 import './App.css';
 
@@ -27,10 +28,18 @@ export default function App() {
               </p>
             )}
           </section>
+
           <section className="app-section">
             <h2 className="section-label">2. Connect your AI</h2>
             <ConnectButton />
           </section>
+
+          {upload && (
+            <section className="app-section">
+              <h2 className="section-label">3. Ask a question</h2>
+              <ChatPanel upload={upload} />
+            </section>
+          )}
         </main>
       </div>
     </AiConnectProvider>
