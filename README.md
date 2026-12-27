@@ -1,4 +1,4 @@
-# AI Data Analyst
+# ai-data-analyst
 
 Upload a CSV, connect your own AI account, and ask questions in plain English. The model searches, filters and aggregates your data through MCP tools — and renders charts from the results.
 
@@ -10,7 +10,7 @@ Built with [AI Connect](https://github.com/tensorpass/aiconnect) by TensorPass. 
 Visitor uploads CSV
         │
         ▼
-  MCP server stores it (per session, in memory)
+  ai-data-analyst-mcp stores it (per session, in memory)
         │
         ▼
   Visitor asks a question in plain English
@@ -25,76 +25,58 @@ Visitor uploads CSV
   Page renders the answer + chart
 ```
 
-## MCP tools
+## Repos
 
-| Tool | What it does |
+| Repo | What it is |
 |---|---|
-| `get_columns` | Lists column names, inferred types and a 5-row sample |
-| `query_data` | Filters rows by column value, returns up to 500 rows |
-| `summarize_column` | count, sum, mean, min, max for a numeric column |
-| `group_by` | Groups by a column, counts or aggregates a numeric column |
+| `ai-data-analyst` (this one) | Frontend — plain HTML, CSS, JS. Deploys to GitHub Pages. |
+| [ai-data-analyst-mcp](https://github.com/MrHope123/ai-data-analyst-mcp) | MCP server — Node.js. Deploys to Railway. |
 
 ## Run locally
 
-You need Node.js 22 or later.
+You need Node.js 22 or later. Start the MCP server first:
 
 ```bash
-git clone https://github.com/mrhope123/ai-data-analyst.git
-cd ai-data-analyst
-```
-
-**Start the MCP server:**
-
-```bash
-cd server
+git clone https://github.com/MrHope123/ai-data-analyst-mcp.git
+cd ai-data-analyst-mcp
 npm install
 npm start
 ```
 
-The server runs on http://localhost:3001.
-
-**Serve the frontend:**
-
-Open a second terminal from the project root:
+Then open the frontend. In a second terminal from this repo:
 
 ```bash
 cd frontend
 npx serve .
 ```
 
-Or open `frontend/index.html` directly in your browser — it works without a build step.
+Open http://localhost:3000 in your browser.
 
-1. Open http://localhost:3000 (or the address `serve` prints).
-2. Drop `sample.csv` from the project root onto the upload zone.
-3. Add [AI Wallet](https://chromewebstore.google.com/detail/ai-wallet/...) to your browser and connect a ChatGPT, Claude or Gemini account. Without the extension, choose **Sign in with OpenRouter**.
-4. Ask: *"What is the average salary by department?"* or *"Show me headcount per location as a chart."*
+1. Drop `sample.csv` onto the upload zone.
+2. Add [AI Wallet](https://tensorpass.app) to your browser and connect a ChatGPT, Claude or Gemini account. Without the extension, choose **Sign in with OpenRouter**.
+3. Ask: *"What is the average salary by department?"* or *"Show me headcount per location as a chart."*
 
 ## Deploy
 
-**Server → Railway (free tier):**
+**MCP server → Railway:**
 
-1. Push the repo to GitHub.
-2. Create a new project on [railway.app](https://railway.app), point it at the `server` folder.
-3. Railway detects Node.js, runs `npm start`, and gives you a URL.
-4. Copy that URL into `frontend/app.js` where it says `your-server.railway.app`.
+See [ai-data-analyst-mcp](https://github.com/MrHope123/ai-data-analyst-mcp) for deploy instructions. Once deployed, copy the Railway URL into `frontend/app.js` where it says `ai-data-analyst-mcp.railway.app`.
 
 **Frontend → GitHub Pages:**
 
-1. In your repo settings, enable Pages from the `frontend` folder (or `docs/` if you rename it).
-2. Your app is live at `https://mrhope123.github.io/ai-data-analyst`.
-
-## Stack
-
-- [AI Connect](https://github.com/tensorpass/aiconnect) — SDK that runs the chat on the visitor's own AI account
-- [Model Context Protocol](https://modelcontextprotocol.io) — how the AI calls the data tools
-- [@modelcontextprotocol/sdk](https://github.com/modelcontextprotocol/typescript-sdk) — MCP server in Node.js
-- [Chart.js](https://www.chartjs.org) — chart rendering
-- Plain HTML, CSS and JavaScript — no build step on the frontend
+In your repo settings, enable Pages from the `frontend` folder. Your app goes live at `https://mrhope123.github.io/ai-data-analyst`.
 
 ## Sample questions to try
 
 - *"What columns does this dataset have?"*
 - *"What is the average salary?"*
-- *"Show me total sales by region as a bar chart."*
-- *"Which department has the most employees?"*
+- *"Show me total salary by department as a bar chart."*
+- *"Which location has the most employees?"*
 - *"Find all rows where status is active."*
+
+## Stack
+
+- [AI Connect](https://github.com/tensorpass/aiconnect) — runs the chat on the visitor's own AI account
+- [ai-data-analyst-mcp](https://github.com/MrHope123/ai-data-analyst-mcp) — MCP server with data analysis tools
+- [Chart.js](https://www.chartjs.org) — chart rendering
+- Plain HTML, CSS and JavaScript — no build step

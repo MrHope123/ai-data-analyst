@@ -1,9 +1,9 @@
 // app.js — wires the CSV upload to the server and watches the chat for chart data.
 
-// Point this at your deployed server. During local development both run on localhost.
+// MCP server (ai-data-analyst-mcp). Replace the production URL with your Railway deployment URL.
 const SERVER_URL = window.location.hostname === 'localhost' || window.location.hostname === '127.0.0.1'
   ? 'http://localhost:3001'
-  : 'https://your-server.railway.app'; // replace with your Railway/Render URL after deploy
+  : 'https://ai-data-analyst-mcp.railway.app';
 
 // A session id keeps this visitor's data separate from others on the server.
 const SESSION_ID = crypto.randomUUID();
