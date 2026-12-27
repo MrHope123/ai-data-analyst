@@ -1,0 +1,36 @@
+/* App layout */
+.app-layout {
+  max-width: 52rem;
+  margin: 0 auto;
+  padding: 0 1.5rem 4rem;
+}
+
+.app-header {
+  padding: 2rem 0 1rem;
+}
+
+.app-subtitle {
+  color: var(--text-muted);
+  margin-top: 0.25rem;
+}
+
+.app-main {
+  display: grid;
+  gap: 1.5rem;
+}
+
+.app-section {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 1.5rem;
+}
+
+.section-label {
+  margin: 0 0 1rem;
+  font-size: 0.8rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--text-muted);
+}
