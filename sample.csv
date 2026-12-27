@@ -1,0 +1,21 @@
+name,department,location,salary,years_experience,status
+Alice Mokoena,Engineering,Johannesburg,85000,4,active
+Brian Dlamini,Engineering,Cape Town,92000,6,active
+Carol Nkosi,Marketing,Johannesburg,67000,3,active
+David Sithole,Marketing,Durban,71000,5,active
+Eve Mahlangu,Sales,Johannesburg,58000,2,active
+Frank Zulu,Sales,Cape Town,62000,3,active
+Grace Ndlovu,Engineering,Johannesburg,98000,8,active
+Henry Khumalo,HR,Pretoria,54000,2,active
+Irene Mthembu,HR,Johannesburg,57000,4,active
+James Cele,Sales,Durban,60000,3,inactive
+Karen Shabalala,Engineering,Cape Town,88000,5,active
+Lebo Molefe,Marketing,Pretoria,69000,4,active
+Mike Nxumalo,Finance,Johannesburg,76000,5,active
+Nandi Buthelezi,Finance,Cape Town,80000,7,active
+Oscar Vilakazi,Sales,Johannesburg,55000,1,active
+Palesa Mabaso,Engineering,Durban,91000,7,active
+Queen Dube,Marketing,Johannesburg,65000,2,active
+Ravi Pillay,Finance,Durban,78000,6,active
+Sarah Botha,HR,Cape Town,52000,1,inactive
+Thabo Radebe,Engineering,Pretoria,95000,9,active
